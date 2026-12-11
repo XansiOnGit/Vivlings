@@ -1,0 +1,58 @@
+@title: Meet the Types
+@run: no
+@done: You don't have to memorize these. Come back to this lesson any time.
+@text:
+## What is a type?
+
+Every value in Vivi is a certain kind of thing. That kind is its type. "hello" is text. 42 is a whole number. true is a yes-or-no answer.
+
+Types matter because they decide what you can do. You can add two numbers, but adding two pieces of text makes no sense.
+
+## Vivi works it out for you
+
+Most of the time you never write a type. Vivi looks at the value and figures it out:
+
+    name := "Vivi"      // text, so a string
+    level := 5          // whole number
+    alive := true       // yes or no
+
+## The types you'll use most
+
+    string      // text, like "hello"
+    bool        // true or false
+    i32         // whole numbers, like 7 or -40
+    f32         // decimal numbers, like 3.14
+    rune        // exactly one character, like a single letter
+
+The "i" in i32 means integer, and 32 is how many bits of memory it uses. You don't need to worry about that yet.
+
+## The rest of the family
+
+There are other sizes of whole number. Bigger numbers fit in bigger sizes:
+
+    i8  i16  i32  i64       // can be negative
+    u8  u16  u32  u64       // "unsigned": zero and up only
+    f32  f64                // decimals, f64 is the more precise one
+
+Two friendly nicknames exist: int means i32, and float means f32.
+
+## Writing a type yourself
+
+If you want to be explicit, put the type before the name:
+
+    i32 age := 9
+    string title := "Mage"
+
+Both ways are correct. Pick whichever you find clearer.
+
+## An empty variable
+
+Declare with a type and no value, and the variable exists but holds nothing (null) until you give it something:
+
+    i32 age
+    age = 9
+
+TASK: nothing to write. Read this over, then press Enter to continue.
+---
+// Nothing to write in this lesson.
+// Read, then press Enter in the tutorial.

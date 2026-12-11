@@ -1,0 +1,54 @@
+@title: Changing Values
+@output: any
+@must_use: :=
+@must_use_any: +=|-=|*=|/=|++|--
+@hint: Declare it first (score := 0), change it (score = 5), then try a shortcut like score += 1. Print it in between.
+@done: Variables vary. That's why they're called variables.
+@text:
+## Values can change
+
+When you declare a variable with :=, you aren't locking it in. You can change it whenever you like.
+
+## Changing with =
+
+A single = means "replace the value". There's no colon, because the variable already exists:
+
+    score := 0
+    println(score)      // 0
+    score = 10
+    println(score)      // 10
+
+Notice the difference. := creates a variable. = changes one that's already there.
+
+## Declare first
+
+You can only change something Vivi already knows about. This fails, because lives was never declared:
+
+    lives = 3
+
+If you want a variable that starts empty, give it a type and leave off the value:
+
+    i32 lives
+    lives = 3
+
+## Shortcuts
+
+Changing a number based on its old value is common:
+
+    score += 5      // same as: score = score + 5
+    score -= 2      // same as: score = score - 2
+    score *= 2      // same as: score = score * 2
+    score++         // add 1
+    score--         // subtract 1
+
+## Constants don't change
+
+Remember :: from last lesson? Those are locked. Use :: for values that should never change, and := for values that will.
+
+TASK: declare a variable, print it, change it with =, print it again, then change it once more with a shortcut like += or ++ and print the final value.
+---
+// 1. declare a variable with :=
+// 2. print it
+// 3. change it with =
+// 4. print it again
+// 5. change it with += or ++, then print it

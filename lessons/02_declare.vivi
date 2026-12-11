@@ -1,0 +1,48 @@
+@title: Declaring Variables
+@output: any
+@must_use: :=
+@must_use: ::
+@must_use_any: i8 |i16 |i32 |i64 |u8 |u16 |u32 |u64 |f32 |f64 |string |bool |rune 
+@must_use: {
+@hint: name := "Vivi"  |  i32 age := 9  |  MAX :: 100  |  println("{name} is {age}")
+@done: You can now name things. Almost everything else builds on this.
+@text:
+## Declaring with :=
+
+:= declares a mutable variable. Vivi infers the type, so you don't have to say it:
+
+    name := "Vivi"       // inferred as a string
+    level := 5           // inferred as an integer
+
+## Declaring with a type
+
+If you prefer being explicit, put the type first:
+
+    i32 age := 9
+    f32 speed := 1.5
+    bool alive := true
+
+## Constants with ::
+
+:: declares an immutable value. It's the same idea as :=, but it can't change later:
+
+    MAX_HP :: 100
+
+## Changing a value
+
+Use = to reassign. The variable must already be declared:
+
+    level = level + 1
+
+## Interpolation
+
+Put an expression in braces inside a string and Vivi fills it in:
+
+    println("{name} is level {level}")
+
+TASK: declare one inferred variable (:=), one typed variable (like i32), and one constant (::). Then print something using {braces}.
+---
+// 1. an inferred variable
+// 2. a typed variable
+// 3. a constant
+// 4. a println using {braces}

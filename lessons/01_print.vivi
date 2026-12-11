@@ -1,0 +1,34 @@
+@title: Hello, Black Mage
+@output: any
+@must_use_any: print(|println(
+@bonus_has: black mage
+@bonus: Tradition upheld.
+@hint: Put some text in quotes inside the parentheses: println("anything").
+@done: That's a complete Vivi program. No main(), no imports.
+@text:
+## Your first program
+
+A Vivi script is just lines of code, run top to bottom. There is no main() requirement and no boilerplate.
+
+## Printing
+
+Two functions put text on screen:
+
+    print("hello")      // no newline after
+    println("hello")    // newline after
+
+The text between the quotes is a string. Everything inside the parentheses is an argument, which is the thing you hand to the function.
+
+## Comments
+
+Anything after // is ignored by Vivi. Use comments to leave notes for yourself:
+
+    println("hi")   // this part is ignored but println still functions.
+
+## Semicolons
+
+Semicolons are optional, we prefer in vivi to not use them however.
+
+TASK: print anything you like. Tradition says Hello, Black Mage! but the checker only cares that your program prints something.
+---
+// Write your code below.
